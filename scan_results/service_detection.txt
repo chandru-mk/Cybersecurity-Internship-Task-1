@@ -1,0 +1,9 @@
+# Nmap 7.991 scan initiated Sun Dec 13 11:08:46 2026 as: /usr/lib/nmap/nmap -sS -sV -p 8000 -oN /home/kali/Cybersecurity-Internship-Task-1/scan_results/service_detection.txt 10.85.27.205
+Nmap scan report for 10.85.27.205
+Host is up (0.000097s latency).
+
+PORT     STATE SERVICE VERSION
+8000/tcp open  http    SimpleHTTPServer 0.6 (Python 3.14.10)
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sun Dec 13 11:08:53 2026 -- 1 IP address (1 host up) scanned in 6.85 seconds

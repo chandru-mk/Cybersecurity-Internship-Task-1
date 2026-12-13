@@ -1,0 +1,13 @@
+Nmap Full TCP Port Scan - Recorded Results
+
+Target IP: 10.85.27.205
+Scan type: TCP SYN Scan
+Ports scanned: 65535
+Open ports: 1
+Filtered ports: 65534
+Open port: 8000/tcp
+Service: HTTP-alt
+Scan duration: 1053.65 seconds
+
+Result:
+8000/tcp open http-alt

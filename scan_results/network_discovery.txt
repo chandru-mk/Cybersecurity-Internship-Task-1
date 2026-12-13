@@ -1,0 +1,10 @@
+# Nmap 7.991 scan initiated Sun Dec 13 11:06:35 2026 as: /usr/lib/nmap/nmap -sn -oN /home/kali/Cybersecurity-Internship-Task-1/scan_results/network_discovery.txt 10.85.27.0/24
+Nmap scan report for 10.85.27.79
+Host is up (0.00032s latency).
+MAC Address: F8:3D:C6:A7:71:3C (AzureWave Technology)
+Nmap scan report for 10.85.27.204
+Host is up (0.0067s latency).
+MAC Address: 72:A1:9A:40:AB:52 (Unknown)
+Nmap scan report for 10.85.27.205
+Host is up.
+# Nmap done at Sun Dec 13 11:06:45 2026 -- 256 IP addresses (3 hosts up) scanned in 9.59 seconds
